@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: banking-management-system
+  profiles:
+    active: dev
+  config:
+    import: classpath:swagger.properties
+     
+logging:
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB
+      max-history: 10
+      file-name-pattern: ./logs/archived/common-logs-%d{yyyy-MM-dd}.%i.log
+  file:
+    name: ./logs/common-project.log
