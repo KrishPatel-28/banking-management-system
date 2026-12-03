@@ -1,4 +1,5 @@
 package com.bank.responseHandler;
+
 import java.util.HashMap;
 import java.util.Map;
 
@@ -127,7 +128,7 @@ public class GenericResponseHandlers {
 				responseMap.put(PAGE_SIZE, handler.pageSize);
 			}
 
-			return new ResponseEntity<>(responseMap, HttpStatus.OK);
+			return new ResponseEntity<>(responseMap, status);
 		}
 
 	}

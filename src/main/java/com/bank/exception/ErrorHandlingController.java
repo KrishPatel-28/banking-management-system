@@ -32,7 +32,7 @@ import lombok.extern.slf4j.Slf4j;
  * Author: Kody Technolab Ltd. <br/>
  * Date : 16-May-2024
  */
-@ControllerAdvice(basePackages = "com.project")
+@ControllerAdvice(basePackages = "com.bank")
 @RequiredArgsConstructor
 @Slf4j
 public class ErrorHandlingController {
@@ -42,13 +42,14 @@ public class ErrorHandlingController {
 	/**
 	 * Central exception handler and generate common custom response
 	 *
-	 * @param  request
-	 * @param  exception
+	 * @param request
+	 * @param exception
 	 * @return
 	 */
 	@ExceptionHandler(Throwable.class)
 	@ResponseBody
-	ResponseEntity<Object> handleControllerException(final HttpServletRequest request, final Throwable exception, final Locale locale) {
+	ResponseEntity<Object> handleControllerException(final HttpServletRequest request, final Throwable exception,
+			final Locale locale) {
 		HttpStatus status = null;
 		String message;
 		if (exception instanceof BaseException baseException) {
@@ -58,13 +59,14 @@ public class ErrorHandlingController {
 			status = baseRuntimeException.getStatus();
 			message = baseRuntimeException.getMessage();
 		} else if (exception instanceof MethodArgumentNotValidException methodArgumentNotValidException) {
-			message = methodArgumentNotValidException.getBindingResult().getFieldErrors().stream().map(FieldError::getDefaultMessage)
-					.collect(Collectors.joining(","));
+			message = methodArgumentNotValidException.getBindingResult().getFieldErrors().stream()
+					.map(FieldError::getDefaultMessage).collect(Collectors.joining(","));
 			status = HttpStatus.BAD_REQUEST;
 		} else if (exception instanceof AccessDeniedException || exception instanceof AuthenticationException) {
 			status = HttpStatus.UNAUTHORIZED;
 			message = exception.getMessage();
-		} else if (exception instanceof MissingServletRequestParameterException || exception instanceof MissingRequestHeaderException
+		} else if (exception instanceof MissingServletRequestParameterException
+				|| exception instanceof MissingRequestHeaderException
 				|| exception instanceof HttpMessageNotReadableException) {
 			status = HttpStatus.INTERNAL_SERVER_ERROR;
 			message = exception.getMessage();
@@ -79,7 +81,7 @@ public class ErrorHandlingController {
 		} else if (exception instanceof MethodArgumentTypeMismatchException) {
 			status = HttpStatus.INTERNAL_SERVER_ERROR;
 			message = "Argument mis matched";
-		} 
+		}
 //		else if (exception instanceof ObjectOptimisticLockingFailureException) {
 //			status = HttpStatus.INTERNAL_SERVER_ERROR;
 //			message = "Something went wrong. Please try again";
