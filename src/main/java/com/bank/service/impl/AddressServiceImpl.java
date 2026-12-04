@@ -56,6 +56,18 @@ public class AddressServiceImpl implements AddressService {
 	}
 
 	/**
+	 * Creates and persists a new address from the provided request payload.
+	 *
+	 * @param addressRequestDTO the request DTO containing address details
+	 * @return the persisted address {@link Address}
+	 */
+	@Override
+	@Transactional
+	public Address createEntity(AddressRequestDTO addressRequestDTO) {
+		return addressRepository.save(addressMapper.toEntity(addressRequestDTO));
+	}
+
+	/**
 	 * Partially updates an existing address identified by its public UUID. Flushes
 	 * changes immediately so updated audit timestamps are reflected in the
 	 * response.
@@ -69,7 +81,7 @@ public class AddressServiceImpl implements AddressService {
 	@Transactional
 	public AddressResponseDTO update(UUID uuid, AddressUpdateDTO addressUpdateDTO) throws NotFoundException {
 		log.info("Updating address with UUID: {}", uuid);
-		Address address = getAddressEntity(uuid);
+		Address address = getEntity(uuid);
 
 		if (addressUpdateDTO.getStreet() != null) {
 			address.setStreet(addressUpdateDTO.getStreet());
@@ -101,9 +113,9 @@ public class AddressServiceImpl implements AddressService {
 	 */
 	@Override
 	@Transactional(readOnly = true)
-	public AddressResponseDTO getAddress(UUID uuid) throws NotFoundException {
+	public AddressResponseDTO get(UUID uuid) throws NotFoundException {
 		log.debug("Fetching address DTO for UUID: {}", uuid);
-		Address address = addressRepository.getByUuid(uuid).orElseThrow(() -> {
+		Address address = addressRepository.findByUuid(uuid).orElseThrow(() -> {
 			log.warn("Address not found for UUID: {}", uuid);
 			return new NotFoundException(
 					messageByLocaleService.getMessage("address.error.notFound", new Object[] { uuid }));
@@ -121,9 +133,9 @@ public class AddressServiceImpl implements AddressService {
 	 */
 	@Override
 	@Transactional(readOnly = true)
-	public Address getAddressEntity(UUID uuid) throws NotFoundException {
+	public Address getEntity(UUID uuid) throws NotFoundException {
 		log.debug("Fetching address entity for UUID: {}", uuid);
-		return addressRepository.getByUuid(uuid).orElseThrow(() -> {
+		return addressRepository.findByUuid(uuid).orElseThrow(() -> {
 			log.warn("Address entity not found for UUID: {}", uuid);
 			return new NotFoundException(
 					messageByLocaleService.getMessage("address.error.notFound", new Object[] { uuid }));
@@ -141,7 +153,7 @@ public class AddressServiceImpl implements AddressService {
 	 */
 	@Override
 	@Transactional(readOnly = true)
-	public List<AddressResponseDTO> getAddress(int pageNo, int pageSize, String sortBy, String sortDirection) {
+	public List<AddressResponseDTO> get(int pageNo, int pageSize, String sortBy, String sortDirection) {
 		log.debug("Fetching addresses page: {}, size: {}, sortBy: {}, sortDirection: {}", pageNo, pageSize, sortBy,
 				sortDirection);
 
@@ -162,7 +174,7 @@ public class AddressServiceImpl implements AddressService {
 	 */
 	@Override
 	@Transactional
-	public void deleteAddress(UUID uuid) throws NotFoundException {
+	public void delete(UUID uuid) throws NotFoundException {
 		log.info("Deleting address with UUID: {}", uuid);
 		Address address = addressRepository.findByUuid(uuid).orElseThrow(() -> {
 			log.warn("Cannot delete; address not found for UUID: {}", uuid);

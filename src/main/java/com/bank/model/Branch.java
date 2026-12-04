@@ -37,7 +37,7 @@ public class Branch {
 	@Column(nullable = false, unique = true, updatable = false)
 	private UUID uuid;
 
-	@Column(nullable = false, unique = true, length = 10)
+	@Column(nullable = false, unique = true, length = 10, updatable = false)
 	private String branchCode;
 
 	@Column(nullable = false, length = 100)
