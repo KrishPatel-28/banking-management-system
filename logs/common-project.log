@@ -3588,3 +3588,328 @@ Caused by: jakarta.persistence.TransactionRequiredException: No EntityManager wi
 2026-12-03T22:32:47.314+05:30  INFO 12280 --- [banking-management-system] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
 2026-12-03T22:32:47.318+05:30  INFO 12280 --- [banking-management-system] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
 2026-12-03T22:32:47.346+05:30  WARN 12280 --- [banking-management-system] [http-nio-8080-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.bank.exception.NotFoundException: Address not found with UUID: 0241f4fe-43f7-41c0-b6cc-5d8de29986fd]
+2026-12-04T10:01:14.935+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : Starting BankingManagementSystem using Java 25.0.3 with PID 24672 (C:\Users\krish.a.patel\Documents\Java Spring Projects\banking-management-system\target\classes started by krish.a.patel in C:\Users\krish.a.patel\Documents\Java Spring Projects\banking-management-system)
+2026-12-04T10:01:14.938+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : The following 1 profile is active: "dev"
+2026-12-04T10:01:14.988+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-04T10:01:14.989+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-04T10:01:16.328+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T10:01:16.393+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 54 ms. Found 1 JPA repository interface.
+2026-12-04T10:01:17.105+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-04T10:01:17.120+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-04T10:01:17.121+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-04T10:01:17.215+05:30  INFO 24672 --- [banking-management-system] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2225 ms
+2026-12-04T10:01:17.369+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-04T10:01:17.632+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7127e7b5
+2026-12-04T10:01:17.633+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-04T10:01:17.842+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.database                       : Set default schema name to public
+2026-12-04T10:01:19.927+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Creating database changelog table with name: public.databasechangelog
+2026-12-04T10:01:20.153+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Reading from public.databasechangelog
+2026-12-04T10:01:20.252+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.snapshot                       : Creating snapshot
+2026-12-04T10:01:20.333+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.lockservice                    : Successfully acquired change log lock
+2026-12-04T10:01:20.335+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.command                        : Using deploymentId: 6358677346
+2026-12-04T10:01:20.338+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Reading from public.databasechangelog
+2026-12-04T10:01:20.379+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.ui                             : Running Changeset: db/master/sql/01-create-address-table.sql::001-create-address-table::krish
+2026-12-04T10:01:20.408+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Custom SQL executed
+2026-12-04T10:01:20.410+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : ChangeSet db/master/sql/01-create-address-table.sql::001-create-address-table::krish ran successfully in 30ms
+2026-12-04T10:01:20.419+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.ui                             : Running Changeset: db/master/sql/02-create-branch-table.sql::002-create-branch-table::krish
+2026-12-04T10:01:20.438+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Custom SQL executed
+2026-12-04T10:01:20.440+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : ChangeSet db/master/sql/02-create-branch-table.sql::002-create-branch-table::krish ran successfully in 21ms
+2026-12-04T10:01:20.445+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.ui                             : Running Changeset: db/master/sql/03-create-customer-table.sql::003-create-customer-table::krish
+2026-12-04T10:01:20.461+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Custom SQL executed
+2026-12-04T10:01:20.463+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : ChangeSet db/master/sql/03-create-customer-table.sql::003-create-customer-table::krish ran successfully in 17ms
+2026-12-04T10:01:20.467+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.ui                             : Running Changeset: db/master/sql/04-create-account-table.sql::004-create-account-table::krish
+2026-12-04T10:01:20.489+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Custom SQL executed
+2026-12-04T10:01:20.490+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : ChangeSet db/master/sql/04-create-account-table.sql::004-create-account-table::krish ran successfully in 23ms
+2026-12-04T10:01:20.493+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.ui                             : Running Changeset: db/master/sql/05-create-transactions-table.sql::005-create-transactions-table::krish
+2026-12-04T10:01:20.509+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Custom SQL executed
+2026-12-04T10:01:20.511+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : ChangeSet db/master/sql/05-create-transactions-table.sql::005-create-transactions-table::krish ran successfully in 17ms
+2026-12-04T10:01:20.522+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : UPDATE SUMMARY
+2026-12-04T10:01:20.522+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Run:                          5
+2026-12-04T10:01:20.522+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Previously run:               0
+2026-12-04T10:01:20.522+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Filtered out:                 0
+2026-12-04T10:01:20.522+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : -------------------------------
+2026-12-04T10:01:20.522+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Total change sets:            5
+2026-12-04T10:01:20.524+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Update summary generated
+2026-12-04T10:01:20.528+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.command                        : Update command completed successfully.
+2026-12-04T10:01:20.529+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.ui                             : Liquibase: Update has been successful. Rows affected: 0
+2026-12-04T10:01:20.533+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.lockservice                    : Successfully released change log lock
+2026-12-04T10:01:20.536+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.command                        : Command execution complete
+2026-12-04T10:01:20.641+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-04T10:01:20.704+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-04T10:01:21.190+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T10:01:21.291+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/banking_management_system]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.6
+	Default catalog/schema: banking_management_system/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-04T10:01:22.705+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T10:01:22.821+05:30  INFO 24672 --- [banking-management-system] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T10:01:22.923+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-04T10:01:23.317+05:30  WARN 24672 --- [banking-management-system] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-04T10:01:23.939+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-04T10:01:23.948+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : Started BankingManagementSystem in 9.773 seconds (process running for 23.852)
+2026-12-04T10:07:56.489+05:30  INFO 24672 --- [banking-management-system] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-04T10:07:56.489+05:30  INFO 24672 --- [banking-management-system] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-04T10:07:56.505+05:30  INFO 24672 --- [banking-management-system] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 16 ms
+2026-12-04T10:11:48.546+05:30  INFO 24672 --- [banking-management-system] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-04T10:11:48.553+05:30  INFO 24672 --- [banking-management-system] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-04T10:11:48.563+05:30  INFO 24672 --- [banking-management-system] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-04T10:11:48.569+05:30  INFO 24672 --- [banking-management-system] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T10:11:48.579+05:30  INFO 24672 --- [banking-management-system] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-04T10:11:48.589+05:30  INFO 24672 --- [banking-management-system] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-04T10:11:48.942+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : Starting BankingManagementSystem using Java 25.0.3 with PID 24672 (C:\Users\krish.a.patel\Documents\Java Spring Projects\banking-management-system\target\classes started by krish.a.patel in C:\Users\krish.a.patel\Documents\Java Spring Projects\banking-management-system)
+2026-12-04T10:11:48.942+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : The following 1 profile is active: "dev"
+2026-12-04T10:11:49.673+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T10:11:49.710+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 34 ms. Found 1 JPA repository interface.
+2026-12-04T10:11:50.014+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-04T10:11:50.014+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-04T10:11:50.014+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-04T10:11:50.072+05:30  INFO 24672 --- [banking-management-system] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1130 ms
+2026-12-04T10:11:50.138+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-04T10:11:50.264+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@78e6baca
+2026-12-04T10:11:50.266+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-04T10:11:50.287+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.database                       : Set default schema name to public
+2026-12-04T10:11:50.364+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Reading from public.databasechangelog
+2026-12-04T10:11:50.402+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.ui                             : Database is up to date, no changesets to execute
+2026-12-04T10:11:50.405+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Reading from public.databasechangelog
+2026-12-04T10:11:50.410+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : UPDATE SUMMARY
+2026-12-04T10:11:50.410+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Run:                          0
+2026-12-04T10:11:50.410+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Previously run:               5
+2026-12-04T10:11:50.410+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Filtered out:                 0
+2026-12-04T10:11:50.410+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : -------------------------------
+2026-12-04T10:11:50.410+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Total change sets:            5
+2026-12-04T10:11:50.410+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Update summary generated
+2026-12-04T10:11:50.410+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.command                        : Command execution complete
+2026-12-04T10:11:50.436+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-04T10:11:50.476+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T10:11:50.485+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/banking_management_system]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.6
+	Default catalog/schema: banking_management_system/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-04T10:11:50.660+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T10:11:50.679+05:30  INFO 24672 --- [banking-management-system] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T10:11:50.801+05:30  WARN 24672 --- [banking-management-system] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-04T10:11:51.006+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-04T10:11:51.012+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : Started BankingManagementSystem in 2.217 seconds (process running for 650.956)
+2026-12-04T10:11:51.017+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-04T10:11:59.775+05:30  INFO 24672 --- [banking-management-system] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-04T10:11:59.775+05:30  INFO 24672 --- [banking-management-system] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-04T10:11:59.775+05:30  INFO 24672 --- [banking-management-system] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-12-04T10:14:35.648+05:30  INFO 24672 --- [banking-management-system] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-04T10:14:35.651+05:30  INFO 24672 --- [banking-management-system] [Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-04T10:14:35.658+05:30  INFO 24672 --- [banking-management-system] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-04T10:14:35.662+05:30  INFO 24672 --- [banking-management-system] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T10:14:35.663+05:30  INFO 24672 --- [banking-management-system] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-12-04T10:14:35.665+05:30  INFO 24672 --- [banking-management-system] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-12-04T10:14:35.780+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : Starting BankingManagementSystem using Java 25.0.3 with PID 24672 (C:\Users\krish.a.patel\Documents\Java Spring Projects\banking-management-system\target\classes started by krish.a.patel in C:\Users\krish.a.patel\Documents\Java Spring Projects\banking-management-system)
+2026-12-04T10:14:35.780+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : The following 1 profile is active: "dev"
+2026-12-04T10:14:36.025+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T10:14:36.043+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15 ms. Found 1 JPA repository interface.
+2026-12-04T10:14:36.162+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-04T10:14:36.164+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-04T10:14:36.164+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-04T10:14:36.190+05:30  INFO 24672 --- [banking-management-system] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 407 ms
+2026-12-04T10:14:36.217+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-04T10:14:36.434+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection org.postgresql.jdbc.PgConnection@7296389a
+2026-12-04T10:14:36.435+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-04T10:14:36.454+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.database                       : Set default schema name to public
+2026-12-04T10:14:36.496+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Reading from public.databasechangelog
+2026-12-04T10:14:36.517+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.ui                             : Database is up to date, no changesets to execute
+2026-12-04T10:14:36.518+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : UPDATE SUMMARY
+2026-12-04T10:14:36.518+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Run:                          0
+2026-12-04T10:14:36.519+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Previously run:               5
+2026-12-04T10:14:36.519+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Filtered out:                 0
+2026-12-04T10:14:36.519+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : -------------------------------
+2026-12-04T10:14:36.519+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Total change sets:            5
+2026-12-04T10:14:36.519+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Update summary generated
+2026-12-04T10:14:36.519+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.command                        : Command execution complete
+2026-12-04T10:14:36.539+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-04T10:14:36.580+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T10:14:36.607+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/banking_management_system]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.6
+	Default catalog/schema: banking_management_system/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-04T10:14:36.747+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T10:14:36.764+05:30  INFO 24672 --- [banking-management-system] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T10:14:36.879+05:30  WARN 24672 --- [banking-management-system] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-04T10:14:37.074+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-04T10:14:37.078+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : Started BankingManagementSystem in 1.332 seconds (process running for 817.022)
+2026-12-04T10:14:37.081+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-04T10:15:43.365+05:30  INFO 24672 --- [banking-management-system] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-04T10:15:43.369+05:30  INFO 24672 --- [banking-management-system] [Thread-9] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-04T10:15:43.388+05:30  INFO 24672 --- [banking-management-system] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-04T10:15:43.393+05:30  INFO 24672 --- [banking-management-system] [Thread-9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T10:15:43.393+05:30  INFO 24672 --- [banking-management-system] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-12-04T10:15:43.404+05:30  INFO 24672 --- [banking-management-system] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-12-04T10:15:43.639+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : Starting BankingManagementSystem using Java 25.0.3 with PID 24672 (C:\Users\krish.a.patel\Documents\Java Spring Projects\banking-management-system\target\classes started by krish.a.patel in C:\Users\krish.a.patel\Documents\Java Spring Projects\banking-management-system)
+2026-12-04T10:15:43.639+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : The following 1 profile is active: "dev"
+2026-12-04T10:15:44.156+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T10:15:44.192+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 23 ms. Found 1 JPA repository interface.
+2026-12-04T10:15:44.378+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-04T10:15:44.394+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-04T10:15:44.394+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-04T10:15:44.458+05:30  INFO 24672 --- [banking-management-system] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 813 ms
+2026-12-04T10:15:44.506+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-12-04T10:15:44.594+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@4e22c1e5
+2026-12-04T10:15:44.596+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-12-04T10:15:44.616+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.database                       : Set default schema name to public
+2026-12-04T10:15:44.729+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Reading from public.databasechangelog
+2026-12-04T10:15:44.782+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.ui                             : Database is up to date, no changesets to execute
+2026-12-04T10:15:44.787+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : UPDATE SUMMARY
+2026-12-04T10:15:44.787+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Run:                          0
+2026-12-04T10:15:44.787+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Previously run:               5
+2026-12-04T10:15:44.787+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Filtered out:                 0
+2026-12-04T10:15:44.787+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : -------------------------------
+2026-12-04T10:15:44.787+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Total change sets:            5
+2026-12-04T10:15:44.787+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Update summary generated
+2026-12-04T10:15:44.787+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.command                        : Command execution complete
+2026-12-04T10:15:44.821+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-04T10:15:44.903+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T10:15:44.919+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/banking_management_system]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.6
+	Default catalog/schema: banking_management_system/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-04T10:15:45.194+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T10:15:45.211+05:30  INFO 24672 --- [banking-management-system] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T10:15:45.487+05:30  WARN 24672 --- [banking-management-system] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-04T10:15:45.745+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-04T10:15:45.753+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : Started BankingManagementSystem in 2.198 seconds (process running for 885.698)
+2026-12-04T10:15:45.755+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-04T10:16:09.950+05:30  INFO 24672 --- [banking-management-system] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-04T10:16:09.950+05:30  INFO 24672 --- [banking-management-system] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-04T10:16:09.950+05:30  INFO 24672 --- [banking-management-system] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-12-04T10:29:36.744+05:30  WARN 24672 --- [banking-management-system] [http-nio-8080-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.bank.exception.NotFoundException: Address not found with UUID: 1cc307e3-ca15-457a-89be-63f904d1f0f9]
+2026-12-04T10:30:09.327+05:30  WARN 24672 --- [banking-management-system] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.bank.exception.NotFoundException: Address not found with UUID: 1cc307e3-ca15-457a-89be-63f904d1f0f8]
+2026-12-04T10:34:43.135+05:30  INFO 24672 --- [banking-management-system] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-04T10:34:43.139+05:30  INFO 24672 --- [banking-management-system] [Thread-13] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-04T10:34:43.164+05:30  INFO 24672 --- [banking-management-system] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-04T10:34:43.173+05:30  INFO 24672 --- [banking-management-system] [Thread-13] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T10:34:43.175+05:30  INFO 24672 --- [banking-management-system] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-12-04T10:34:43.195+05:30  INFO 24672 --- [banking-management-system] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-12-04T10:34:43.332+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : Starting BankingManagementSystem using Java 25.0.3 with PID 24672 (C:\Users\krish.a.patel\Documents\Java Spring Projects\banking-management-system\target\classes started by krish.a.patel in C:\Users\krish.a.patel\Documents\Java Spring Projects\banking-management-system)
+2026-12-04T10:34:43.332+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : The following 1 profile is active: "dev"
+2026-12-04T10:34:43.680+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T10:34:43.693+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 1 JPA repository interface.
+2026-12-04T10:34:43.827+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-04T10:34:43.828+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-04T10:34:43.829+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-04T10:34:43.855+05:30  INFO 24672 --- [banking-management-system] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 520 ms
+2026-12-04T10:34:43.883+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-12-04T10:34:43.942+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection org.postgresql.jdbc.PgConnection@df6f577
+2026-12-04T10:34:43.942+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-12-04T10:34:43.957+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.database                       : Set default schema name to public
+2026-12-04T10:34:44.006+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Reading from public.databasechangelog
+2026-12-04T10:34:44.029+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.ui                             : Database is up to date, no changesets to execute
+2026-12-04T10:34:44.031+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : UPDATE SUMMARY
+2026-12-04T10:34:44.031+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Run:                          0
+2026-12-04T10:34:44.031+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Previously run:               5
+2026-12-04T10:34:44.031+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Filtered out:                 0
+2026-12-04T10:34:44.031+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : -------------------------------
+2026-12-04T10:34:44.031+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Total change sets:            5
+2026-12-04T10:34:44.031+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Update summary generated
+2026-12-04T10:34:44.033+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.command                        : Command execution complete
+2026-12-04T10:34:44.056+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-04T10:34:44.100+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T10:34:44.110+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/banking_management_system]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.6
+	Default catalog/schema: banking_management_system/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-04T10:34:44.244+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T10:34:44.259+05:30  INFO 24672 --- [banking-management-system] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T10:34:44.376+05:30  WARN 24672 --- [banking-management-system] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-04T10:34:44.516+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-04T10:34:44.521+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : Started BankingManagementSystem in 1.226 seconds (process running for 2024.504)
+2026-12-04T10:34:44.522+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-04T10:39:16.077+05:30  INFO 24672 --- [banking-management-system] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-04T10:39:16.081+05:30  INFO 24672 --- [banking-management-system] [Thread-17] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-04T10:39:16.098+05:30  INFO 24672 --- [banking-management-system] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-04T10:39:16.106+05:30  INFO 24672 --- [banking-management-system] [Thread-17] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T10:39:16.108+05:30  INFO 24672 --- [banking-management-system] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-12-04T10:39:16.112+05:30  INFO 24672 --- [banking-management-system] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2026-12-04T10:39:16.235+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : Starting BankingManagementSystem using Java 25.0.3 with PID 24672 (C:\Users\krish.a.patel\Documents\Java Spring Projects\banking-management-system\target\classes started by krish.a.patel in C:\Users\krish.a.patel\Documents\Java Spring Projects\banking-management-system)
+2026-12-04T10:39:16.235+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : The following 1 profile is active: "dev"
+2026-12-04T10:39:16.474+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T10:39:16.486+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 1 JPA repository interface.
+2026-12-04T10:39:16.608+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-04T10:39:16.610+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-04T10:39:16.610+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-04T10:39:16.636+05:30  INFO 24672 --- [banking-management-system] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 398 ms
+2026-12-04T10:39:16.664+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2026-12-04T10:39:16.723+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection org.postgresql.jdbc.PgConnection@547d03eb
+2026-12-04T10:39:16.723+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2026-12-04T10:39:16.738+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.database                       : Set default schema name to public
+2026-12-04T10:39:16.777+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.changelog                      : Reading from public.databasechangelog
+2026-12-04T10:39:16.796+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.ui                             : Database is up to date, no changesets to execute
+2026-12-04T10:39:16.797+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : UPDATE SUMMARY
+2026-12-04T10:39:16.797+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Run:                          0
+2026-12-04T10:39:16.797+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Previously run:               5
+2026-12-04T10:39:16.798+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Filtered out:                 0
+2026-12-04T10:39:16.798+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : -------------------------------
+2026-12-04T10:39:16.798+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Total change sets:            5
+2026-12-04T10:39:16.798+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.util                           : Update summary generated
+2026-12-04T10:39:16.798+05:30  INFO 24672 --- [banking-management-system] [restartedMain] liquibase.command                        : Command execution complete
+2026-12-04T10:39:16.814+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-04T10:39:16.853+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T10:39:16.862+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/banking_management_system]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.6
+	Default catalog/schema: banking_management_system/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-04T10:39:16.963+05:30  INFO 24672 --- [banking-management-system] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T10:39:16.977+05:30  INFO 24672 --- [banking-management-system] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T10:39:17.075+05:30  WARN 24672 --- [banking-management-system] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-04T10:39:17.232+05:30  INFO 24672 --- [banking-management-system] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-04T10:39:17.237+05:30  INFO 24672 --- [banking-management-system] [restartedMain] com.bank.BankingManagementSystem         : Started BankingManagementSystem in 1.048 seconds (process running for 2297.221)
+2026-12-04T10:39:17.239+05:30  INFO 24672 --- [banking-management-system] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-04T10:39:34.220+05:30  INFO 24672 --- [banking-management-system] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-04T10:39:34.221+05:30  INFO 24672 --- [banking-management-system] [Thread-21] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-04T10:39:34.230+05:30  INFO 24672 --- [banking-management-system] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-04T10:39:34.233+05:30  INFO 24672 --- [banking-management-system] [Thread-21] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T10:39:34.235+05:30  INFO 24672 --- [banking-management-system] [Thread-21] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2026-12-04T10:39:34.237+05:30  INFO 24672 --- [banking-management-system] [Thread-21] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
