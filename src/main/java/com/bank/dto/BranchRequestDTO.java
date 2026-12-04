@@ -22,7 +22,7 @@ import lombok.Setter;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-@Schema(name = "${swagger.branch.request.name}", description = "${swagger.branch.request.description}")
+@Schema(name = "BranchRequest", description = "${swagger.branch.request.description}")
 public class BranchRequestDTO {
 
 	/**

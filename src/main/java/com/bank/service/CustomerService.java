@@ -1,0 +1,27 @@
+package com.bank.service;
+
+import java.util.List;
+import java.util.UUID;
+
+import com.bank.dto.CustomerRequestDTO;
+import com.bank.dto.CustomerResponseDTO;
+import com.bank.dto.CustomerUpdateDTO;
+import com.bank.exception.ConflictException;
+import com.bank.exception.NotFoundException;
+import com.bank.model.Customer;
+
+public interface CustomerService {
+	CustomerResponseDTO create(CustomerRequestDTO customerRequestDTO) throws ConflictException;
+
+	CustomerResponseDTO get(UUID uuid) throws NotFoundException;
+
+	Customer getEntity(UUID uuid) throws NotFoundException;
+
+	List<CustomerResponseDTO> get(int pageNo, int pageSize, String sortBy, String sortDirection);
+
+	CustomerResponseDTO update(CustomerUpdateDTO customerUpdateDTO) throws ConflictException, NotFoundException;
+
+	void delete(UUID uuid) throws NotFoundException;
+
+	boolean existsByUuid(UUID uuid);
+}

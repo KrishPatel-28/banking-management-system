@@ -48,8 +48,11 @@ public class Customer {
 	@Column(nullable = false, length = 60)
 	private String lastName;
 
+	@Column(nullable = false, updatable = false, unique = true, length = 50)
+	private String panNumber;
+
 	@Column(nullable = false)
-	private LocalDate birthDate;
+	private LocalDate dateOfBirth;
 
 	@Column(nullable = false, length = 15)
 	private String contactNumber;
@@ -59,7 +62,7 @@ public class Customer {
 
 	@Enumerated(EnumType.STRING)
 	@Column(nullable = false, length = 30)
-	private KycStatus kycStatus;
+	private KycStatus kycStatus = KycStatus.PENDING;
 
 	@OneToOne(fetch = FetchType.LAZY, cascade = CascadeType.ALL, orphanRemoval = true, optional = false)
 	@JoinColumn(name = "address_id", nullable = false, unique = true)

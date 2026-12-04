@@ -21,7 +21,7 @@ import lombok.Setter;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-@Schema(name = "${swagger.branch.update.name}", description = "${swagger.branch.update.description}")
+@Schema(name = "BranchUpdate", description = "${swagger.branch.update.description}")
 public class BranchUpdateDTO {
 
 	/**
