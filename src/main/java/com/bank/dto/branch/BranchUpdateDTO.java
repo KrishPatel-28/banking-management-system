@@ -23,14 +23,15 @@ import lombok.Setter;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-@Schema(name = "BranchUpdate", description = "${swagger.branch.update.description}")
+@Schema(name = "BranchUpdate", description = "Payload for updating existing bank branch fields")
 public class BranchUpdateDTO {
 
 	/**
 	 * Updated branch name (optional).
 	 */
 	@Size(max = 100, message = "{branch.name.size}")
-	@Schema(description = "${swagger.branch.field.name.description}", example = "${swagger.branch.field.name.example}")
+	@Pattern(regexp = ".*\\S.*", message = "{branch.name.blank}")
+	@Schema(description = "${swagger.branch.field.name.description}", example = "Thaltej Main Branch", maxLength = 100, requiredMode = Schema.RequiredMode.NOT_REQUIRED)
 	private String name;
 
 	/**
@@ -38,20 +39,21 @@ public class BranchUpdateDTO {
 	 */
 	@Email(message = "{branch.email.invalid}")
 	@Size(max = 100, message = "{branch.email.size}")
-	@Schema(description = "${swagger.branch.field.email.description}", example = "${swagger.branch.field.email.example}")
+	@Schema(description = "${swagger.branch.field.email.description}", example = "thaltej.branch@bank.com", maxLength = 100, requiredMode = Schema.RequiredMode.NOT_REQUIRED)
 	private String email;
 
 	/**
 	 * Updated unique branch contact number (optional).
 	 */
-	@Pattern(regexp = "^[+]?[0-9]{10,15}$", message = "{branch.contact.invalid}")
-	@Schema(description = "${swagger.branch.field.contactNumber.description}", example = "${swagger.branch.field.contactNumber.example}")
+	@Size(max = 15, message = "{branch.contactNumber.size}")
+	@Pattern(regexp = "^[+]?[0-9]{10,15}$", message = "{branch.contactNumber.pattern}")
+	@Schema(description = "${swagger.branch.field.contactNumber.description}", example = "+919876543210", maxLength = 15, requiredMode = Schema.RequiredMode.NOT_REQUIRED)
 	private String contactNumber;
 
 	/**
 	 * Updated address details for the branch (optional).
 	 */
 	@Valid
-	@Schema(description = "${swagger.branch.field.address.update.description}")
+	@Schema(description = "${swagger.branch.field.address.update.description}", requiredMode = Schema.RequiredMode.NOT_REQUIRED)
 	private AddressUpdateDTO address;
 }

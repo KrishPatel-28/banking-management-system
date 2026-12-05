@@ -26,7 +26,7 @@ import lombok.Setter;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-@Schema(name = "CustomerUpdate", description = "${swagger.customer.update.description}")
+@Schema(name = "CustomerUpdate", description = "Payload for updating existing customer fields")
 public class CustomerUpdateDTO {
 
 	/**
@@ -34,7 +34,7 @@ public class CustomerUpdateDTO {
 	 */
 	@Size(max = 60, message = "{customer.firstName.size}")
 	@Pattern(regexp = ".*\\S.*", message = "{customer.firstName.blank}")
-	@Schema(description = "${swagger.customer.field.firstName.description}", example = "${swagger.customer.field.firstName.example}", maxLength = 60, requiredMode = Schema.RequiredMode.NOT_REQUIRED)
+	@Schema(description = "Customer's legal first name (max 60 characters)", example = "Aarav", maxLength = 60, requiredMode = Schema.RequiredMode.NOT_REQUIRED)
 	private String firstName;
 
 	/**
@@ -42,14 +42,14 @@ public class CustomerUpdateDTO {
 	 */
 	@Size(max = 60, message = "{customer.lastName.size}")
 	@Pattern(regexp = ".*\\S.*", message = "{customer.lastName.blank}")
-	@Schema(description = "${swagger.customer.field.lastName.description}", example = "${swagger.customer.field.lastName.example}", maxLength = 60, requiredMode = Schema.RequiredMode.NOT_REQUIRED)
+	@Schema(description = "Customer's legal last name (max 60 characters)", example = "Patel", maxLength = 60, requiredMode = Schema.RequiredMode.NOT_REQUIRED)
 	private String lastName;
 
 	/**
 	 * Updated customer date of birth (optional).
 	 */
 	@Past(message = "{customer.birthDate.past}")
-	@Schema(description = "${swagger.customer.field.dateOfBirth.description}", example = "${swagger.customer.field.dateOfBirth.example}", requiredMode = Schema.RequiredMode.NOT_REQUIRED)
+	@Schema(description = "Customer's date of birth (YYYY-MM-DD, must be in the past)", example = "1998-05-14", requiredMode = Schema.RequiredMode.NOT_REQUIRED)
 	private LocalDate dateOfBirth;
 
 	/**
@@ -57,7 +57,7 @@ public class CustomerUpdateDTO {
 	 */
 	@Size(max = 15, message = "{customer.contactNumber.size}")
 	@Pattern(regexp = "^[+]?[0-9]{10,15}$", message = "{customer.contactNumber.pattern}")
-	@Schema(description = "${swagger.customer.field.contactNumber.description}", example = "${swagger.customer.field.contactNumber.example}", maxLength = 15, requiredMode = Schema.RequiredMode.NOT_REQUIRED)
+	@Schema(description = "Customer's contact phone number (10 to 15 digits, optional leading '+')", example = "+919876543210", maxLength = 15, requiredMode = Schema.RequiredMode.NOT_REQUIRED)
 	private String contactNumber;
 
 	/**
@@ -65,13 +65,13 @@ public class CustomerUpdateDTO {
 	 */
 	@Email(message = "{customer.email.invalid}")
 	@Size(max = 100, message = "{customer.email.size}")
-	@Schema(description = "${swagger.customer.field.email.description}", example = "${swagger.customer.field.email.example}", maxLength = 100, requiredMode = Schema.RequiredMode.NOT_REQUIRED)
+	@Schema(description = "Optional email address of the customer (max 100 characters)", example = "aarav.patel@example.com", maxLength = 100, requiredMode = Schema.RequiredMode.NOT_REQUIRED)
 	private String email;
 
 	/**
 	 * Updated address details for the customer (optional).
 	 */
 	@Valid
-	@Schema(description = "${swagger.customer.field.address.update.description}", requiredMode = Schema.RequiredMode.NOT_REQUIRED)
+	@Schema(description = "Address fields to update for the customer", requiredMode = Schema.RequiredMode.NOT_REQUIRED)
 	private AddressUpdateDTO address;
 }

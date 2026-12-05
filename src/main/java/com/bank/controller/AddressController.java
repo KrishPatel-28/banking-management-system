@@ -82,7 +82,7 @@ public class AddressController {
 	 */
 	@Operation(summary = "${swagger.address.getAll.summary}", description = "${swagger.address.getAll.description}")
 	@ApiResponses({ @ApiResponse(responseCode = "200", description = "${swagger.address.getAll.response.200}") })
-	@GetMapping("/getAll")
+	@GetMapping
 	public ResponseEntity<Object> getAllAddress(
 			@Parameter(description = "${swagger.pagination.pageNo.description}", example = "0") @RequestParam(required = false, defaultValue = "0") int pageNo,
 
