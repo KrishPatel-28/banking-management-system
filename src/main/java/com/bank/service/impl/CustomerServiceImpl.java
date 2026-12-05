@@ -9,15 +9,16 @@ import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import com.bank.dto.CustomerRequestDTO;
-import com.bank.dto.CustomerResponseDTO;
-import com.bank.dto.CustomerUpdateDTO;
+import com.bank.dto.customer.CustomerRequestDTO;
+import com.bank.dto.customer.CustomerResponseDTO;
+import com.bank.dto.customer.CustomerUpdateDTO;
 import com.bank.exception.ConflictException;
 import com.bank.exception.NotFoundException;
 import com.bank.locale.MessageByLocaleService;
 import com.bank.mapper.CustomerMapper;
 import com.bank.model.Customer;
 import com.bank.repository.CustomerRepository;
+import com.bank.service.AddressService;
 import com.bank.service.CustomerService;
 
 import lombok.AllArgsConstructor;
@@ -25,26 +26,29 @@ import lombok.AllArgsConstructor;
 @Service
 @AllArgsConstructor
 public class CustomerServiceImpl implements CustomerService {
-	private CustomerRepository customerRepository;
-	private CustomerMapper customerMapper;
-	private MessageByLocaleService messageByLocaleService;
+	private final CustomerRepository customerRepository;
+	private final CustomerMapper customerMapper;
+	private final MessageByLocaleService messageByLocaleService;
+	private final AddressService addressService;
 
 	@Override
+	@Transactional
 	public CustomerResponseDTO create(CustomerRequestDTO customerRequestDTO) throws ConflictException {
-		// TODO Auto-generated method stub
-		return null;
+		Customer customer = customerMapper.toEntity(customerRequestDTO);
+		return customerMapper.toDto(customerRepository.save(customer));
 	}
 
 	@Override
+	@Transactional
 	public CustomerResponseDTO get(UUID uuid) throws NotFoundException {
-		// TODO Auto-generated method stub
-		return null;
+		return customerMapper.toDto(getEntity(uuid));
 	}
 
 	@Override
+	@Transactional
 	public Customer getEntity(UUID uuid) throws NotFoundException {
-		// TODO Auto-generated method stub
-		return null;
+		return customerRepository.findByUuid(uuid).orElseThrow(() -> new NotFoundException(
+				messageByLocaleService.getMessage("customer.error.notFound", new Object[] { uuid })));
 	}
 
 	@Override
@@ -59,9 +63,30 @@ public class CustomerServiceImpl implements CustomerService {
 
 	@Override
 	@Transactional
-	public CustomerResponseDTO update(CustomerUpdateDTO customerUpdateDTO) throws ConflictException, NotFoundException {
-		// TODO Auto-generated method stub
-		return null;
+	public CustomerResponseDTO update(UUID uuid, CustomerUpdateDTO customerUpdateDTO)
+			throws ConflictException, NotFoundException {
+
+		Customer customer = getEntity(uuid);
+		if (customerUpdateDTO.getFirstName() != null) {
+			customer.setFirstName(customerUpdateDTO.getFirstName());
+		}
+		if (customerUpdateDTO.getLastName() != null) {
+			customer.setLastName(customerUpdateDTO.getLastName());
+		}
+		if (customerUpdateDTO.getDateOfBirth() != null) {
+			customer.setDateOfBirth(customerUpdateDTO.getDateOfBirth());
+		}
+		if (customerUpdateDTO.getContactNumber() != null) {
+			customer.setContactNumber(customerUpdateDTO.getContactNumber());
+		}
+		if (customerUpdateDTO.getEmail() != null) {
+			customer.setEmail(customerUpdateDTO.getEmail());
+		}
+		if (customerUpdateDTO.getAddress() != null && customer.getAddress() != null) {
+			addressService.update(customer.getAddress().getUuid(), customerUpdateDTO.getAddress());
+		}
+
+		return customerMapper.toDto(customerRepository.save(customer));
 	}
 
 	@Override
@@ -79,5 +104,4 @@ public class CustomerServiceImpl implements CustomerService {
 	public boolean existsByUuid(UUID uuid) {
 		return customerRepository.existsByUuid(uuid);
 	}
-
 }

@@ -9,9 +9,9 @@ import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import com.bank.dto.AddressRequestDTO;
-import com.bank.dto.AddressResponseDTO;
-import com.bank.dto.AddressUpdateDTO;
+import com.bank.dto.address.AddressRequestDTO;
+import com.bank.dto.address.AddressResponseDTO;
+import com.bank.dto.address.AddressUpdateDTO;
 import com.bank.exception.NotFoundException;
 import com.bank.locale.MessageByLocaleService;
 import com.bank.mapper.AddressMapper;

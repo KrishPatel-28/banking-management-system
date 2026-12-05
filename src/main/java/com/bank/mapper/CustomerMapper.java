@@ -5,9 +5,9 @@ import java.util.List;
 import org.springframework.beans.BeanUtils;
 import org.springframework.stereotype.Component;
 
-import com.bank.dto.CustomerRequestDTO;
-import com.bank.dto.CustomerResponseDTO;
-import com.bank.dto.CustomerUpdateDTO;
+import com.bank.dto.customer.CustomerRequestDTO;
+import com.bank.dto.customer.CustomerResponseDTO;
+import com.bank.dto.customer.CustomerUpdateDTO;
 import com.bank.model.Customer;
 
 @Component

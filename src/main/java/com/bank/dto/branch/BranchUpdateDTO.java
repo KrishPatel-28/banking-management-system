@@ -1,4 +1,6 @@
-package com.bank.dto;
+package com.bank.dto.branch;
+
+import com.bank.dto.address.AddressUpdateDTO;
 
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.validation.Valid;

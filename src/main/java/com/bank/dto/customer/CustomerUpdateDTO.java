@@ -1,6 +1,8 @@
-package com.bank.dto;
+package com.bank.dto.customer;
 
 import java.time.LocalDate;
+
+import com.bank.dto.address.AddressUpdateDTO;
 
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.validation.Valid;

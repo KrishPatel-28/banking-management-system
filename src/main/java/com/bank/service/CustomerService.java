@@ -3,9 +3,9 @@ package com.bank.service;
 import java.util.List;
 import java.util.UUID;
 
-import com.bank.dto.CustomerRequestDTO;
-import com.bank.dto.CustomerResponseDTO;
-import com.bank.dto.CustomerUpdateDTO;
+import com.bank.dto.customer.CustomerRequestDTO;
+import com.bank.dto.customer.CustomerResponseDTO;
+import com.bank.dto.customer.CustomerUpdateDTO;
 import com.bank.exception.ConflictException;
 import com.bank.exception.NotFoundException;
 import com.bank.model.Customer;
@@ -19,7 +19,8 @@ public interface CustomerService {
 
 	List<CustomerResponseDTO> get(int pageNo, int pageSize, String sortBy, String sortDirection);
 
-	CustomerResponseDTO update(CustomerUpdateDTO customerUpdateDTO) throws ConflictException, NotFoundException;
+	CustomerResponseDTO update(UUID uuid, CustomerUpdateDTO customerUpdateDTO)
+			throws ConflictException, NotFoundException;
 
 	void delete(UUID uuid) throws NotFoundException;
 

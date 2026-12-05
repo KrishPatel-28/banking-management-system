@@ -1,9 +1,10 @@
-package com.bank.dto;
+package com.bank.dto.customer;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.UUID;
 
+import com.bank.dto.address.AddressResponseDTO;
 import com.bank.enums.KycStatus;
 import com.fasterxml.jackson.annotation.JsonInclude;
 

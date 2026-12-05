@@ -15,9 +15,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.bank.dto.AddressRequestDTO;
-import com.bank.dto.AddressResponseDTO;
-import com.bank.dto.AddressUpdateDTO;
+import com.bank.dto.address.AddressRequestDTO;
+import com.bank.dto.address.AddressResponseDTO;
+import com.bank.dto.address.AddressUpdateDTO;
 import com.bank.exception.NotFoundException;
 import com.bank.locale.MessageByLocaleService;
 import com.bank.responseHandler.GenericResponseHandlers;

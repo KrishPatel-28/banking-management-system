@@ -1,4 +1,4 @@
-package com.bank.dto;
+package com.bank.dto.address;
 
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.validation.constraints.Pattern;

@@ -1,8 +1,9 @@
-package com.bank.dto;
+package com.bank.dto.branch;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
 
+import com.bank.dto.address.AddressResponseDTO;
 import com.fasterxml.jackson.annotation.JsonInclude;
 
 import io.swagger.v3.oas.annotations.media.Schema;

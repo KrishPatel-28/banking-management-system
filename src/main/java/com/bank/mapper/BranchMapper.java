@@ -5,9 +5,9 @@ import java.util.List;
 import org.springframework.beans.BeanUtils;
 import org.springframework.stereotype.Component;
 
-import com.bank.dto.BranchRequestDTO;
-import com.bank.dto.BranchResponseDTO;
-import com.bank.dto.BranchUpdateDTO;
+import com.bank.dto.branch.BranchRequestDTO;
+import com.bank.dto.branch.BranchResponseDTO;
+import com.bank.dto.branch.BranchUpdateDTO;
 import com.bank.model.Branch;
 
 @Component

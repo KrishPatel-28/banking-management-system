@@ -1,4 +1,4 @@
-package com.bank.dto;
+package com.bank.dto.address;
 
 import java.time.LocalDateTime;
 import java.util.UUID;

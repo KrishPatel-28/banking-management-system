@@ -15,9 +15,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.bank.dto.BranchRequestDTO;
-import com.bank.dto.BranchResponseDTO;
-import com.bank.dto.BranchUpdateDTO;
+import com.bank.dto.branch.BranchRequestDTO;
+import com.bank.dto.branch.BranchResponseDTO;
+import com.bank.dto.branch.BranchUpdateDTO;
 import com.bank.exception.ConflictException;
 import com.bank.exception.NotFoundException;
 import com.bank.locale.MessageByLocaleService;
