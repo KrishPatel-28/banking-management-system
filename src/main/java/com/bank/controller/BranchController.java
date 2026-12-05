@@ -26,6 +26,9 @@ import com.bank.service.BranchService;
 
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;
+import io.swagger.v3.oas.annotations.media.ArraySchema;
+import io.swagger.v3.oas.annotations.media.Content;
+import io.swagger.v3.oas.annotations.media.Schema;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
 import io.swagger.v3.oas.annotations.responses.ApiResponses;
 import io.swagger.v3.oas.annotations.tags.Tag;
@@ -59,9 +62,8 @@ public class BranchController {
 	 */
 	@PostMapping
 	@Operation(summary = "${swagger.branch.create.summary}", description = "${swagger.branch.create.description}")
-	@ApiResponses(value = { @ApiResponse(responseCode = "201", description = "${swagger.branch.create.response.201}"),
-			@ApiResponse(responseCode = "400", description = "${swagger.common.response.400}"),
-			@ApiResponse(responseCode = "409", description = "${swagger.branch.create.response.409}") })
+	@ApiResponse(responseCode = "200", // or "201" for create
+			description = "${swagger.branch.getByUuid.response.200}", content = @Content(mediaType = "application/json", schema = @Schema(implementation = BranchResponseDTO.class)))
 	public ResponseEntity<Object> create(@Valid @RequestBody BranchRequestDTO branchRequestDTO)
 			throws ConflictException {
 		log.info("REST request to create branch with code: {}", branchRequestDTO.getBranchCode());
@@ -138,7 +140,7 @@ public class BranchController {
 	 */
 	@GetMapping
 	@Operation(summary = "${swagger.branch.getAll.summary}", description = "${swagger.branch.getAll.description}")
-	@ApiResponses(value = { @ApiResponse(responseCode = "200", description = "${swagger.branch.getAll.response.200}") })
+	@ApiResponse(responseCode = "200", description = "${swagger.branch.getAll.response.200}", content = @Content(mediaType = "application/json", array = @ArraySchema(schema = @Schema(implementation = BranchResponseDTO.class))))
 	public ResponseEntity<Object> getAll(
 			@Parameter(description = "${swagger.pagination.param.pageNo.description}") @RequestParam(defaultValue = "0") int pageNo,
 			@Parameter(description = "${swagger.pagination.param.pageSize.description}") @RequestParam(defaultValue = "10") int pageSize,

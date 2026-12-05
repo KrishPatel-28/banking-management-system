@@ -25,7 +25,7 @@ import lombok.Setter;
 @NoArgsConstructor
 @AllArgsConstructor
 @JsonInclude(JsonInclude.Include.NON_NULL)
-@Schema(name = "CustomerUpdate", description = "${swagger.customer.response.description}")
+@Schema(name = "CustomerResponse", description = "${swagger.customer.response.description}")
 public class CustomerResponseDTO {
 
 	/**

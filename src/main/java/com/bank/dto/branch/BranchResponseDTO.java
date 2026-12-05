@@ -23,7 +23,7 @@ import lombok.Setter;
 @NoArgsConstructor
 @AllArgsConstructor
 @JsonInclude(JsonInclude.Include.NON_NULL)
-@Schema(name = "${swagger.branch.response.name}", description = "${swagger.branch.response.description}")
+@Schema(name = "BranchResponse", description = "${swagger.branch.response.description}")
 public class BranchResponseDTO {
 
 	/**
