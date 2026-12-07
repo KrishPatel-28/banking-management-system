@@ -53,6 +53,10 @@ public class CustomerServiceImpl implements CustomerService {
 	public CustomerResponseDTO create(CustomerRequestDTO customerRequestDTO) throws ConflictException {
 		log.info("Creating new customer: {} {}", customerRequestDTO.getFirstName(), customerRequestDTO.getLastName());
 
+		if (customerRepository.existsByPanNumber(customerRequestDTO.getPanNumber())) {
+			throw new ConflictException(messageByLocaleService.getMessage("customer.error.alreadyExist", null));
+		}
+
 		Address address = addressService.createEntity(customerRequestDTO.getAddress());
 		Customer customer = customerMapper.toEntity(customerRequestDTO);
 		customer.setAddress(address);

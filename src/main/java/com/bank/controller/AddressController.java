@@ -168,7 +168,6 @@ public class AddressController {
 		log.info("Address deleted successfully for UUID: {}", uuid);
 
 		return new GenericResponseHandlers.Builder().setStatus(HttpStatus.OK)
-				.setMessage(messageByLocaleService.getMessage("address.response.deleted", new Object[] { uuid }))
-				.create();
+				.setMessage(messageByLocaleService.getMessage("address.response.deleted", null)).create();
 	}
 }

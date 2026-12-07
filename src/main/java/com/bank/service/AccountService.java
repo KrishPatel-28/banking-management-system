@@ -6,10 +6,11 @@ import java.util.UUID;
 import com.bank.dto.account.AccountRequestDTO;
 import com.bank.dto.account.AccountResponseDTO;
 import com.bank.exception.NotFoundException;
+import com.bank.exception.ValidationException;
 import com.bank.model.Account;
 
 public interface AccountService {
-	AccountResponseDTO create(AccountRequestDTO accountRequestDTO) throws NotFoundException;
+	AccountResponseDTO create(AccountRequestDTO accountRequestDTO) throws NotFoundException, ValidationException;
 
 	AccountResponseDTO get(UUID uuid) throws NotFoundException;
 

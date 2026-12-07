@@ -11,7 +11,9 @@ import org.springframework.transaction.annotation.Transactional;
 
 import com.bank.dto.account.AccountRequestDTO;
 import com.bank.dto.account.AccountResponseDTO;
+import com.bank.enums.KycStatus;
 import com.bank.exception.NotFoundException;
+import com.bank.exception.ValidationException;
 import com.bank.locale.MessageByLocaleService;
 import com.bank.mapper.AccountMapper;
 import com.bank.model.Account;
@@ -47,17 +49,23 @@ public class AccountServiceImpl implements AccountService {
 	 * @param accountRequestDTO DTO containing account type, branch UUID, and
 	 *                          customer UUID
 	 * @return created {@link AccountResponseDTO}
-	 * @throws NotFoundException if the referenced branch or customer does not exist
+	 * @throws NotFoundException   if the referenced branch or customer does not
+	 *                             exist
+	 * @throws ValidationException
 	 */
 	@Override
 	@Transactional
-	public AccountResponseDTO create(AccountRequestDTO accountRequestDTO) throws NotFoundException {
+	public AccountResponseDTO create(AccountRequestDTO accountRequestDTO)
+			throws NotFoundException, ValidationException {
 		log.info("Creating new {} account for customer UUID: {} at branch UUID: {}", accountRequestDTO.getAccountType(),
 				accountRequestDTO.getCustomerUuid(), accountRequestDTO.getBranchUuid());
 
 		Account account = accountMapper.toEntity(accountRequestDTO);
 		account.setBranch(branchService.getEntity(accountRequestDTO.getBranchUuid()));
 		account.setCustomer(customerService.getEntity(accountRequestDTO.getCustomerUuid()));
+		if (!account.getCustomer().getKycStatus().equals(KycStatus.VERIFIED)) {
+			throw new ValidationException(messageByLocaleService.getMessage("account.error.kycNotVerified", null));
+		}
 
 		// Generate a unique 15-digit account number
 		String accountNo = Accounts.accountNumberGenerator();

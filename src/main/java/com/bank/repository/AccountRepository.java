@@ -13,5 +13,4 @@ public interface AccountRepository extends JpaRepository<Account, Long> {
 	boolean existsByUuid(UUID uuid);
 
 	Optional<Account> findByUuid(UUID uuid);
-
 }
