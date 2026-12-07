@@ -40,7 +40,7 @@ import lombok.extern.slf4j.Slf4j;
 @AllArgsConstructor
 @RestController
 @RequestMapping("/bank/address")
-@Tag(name = "Address", description = "${swagger.address.tag.description}")
+@Tag(name = "${swagger.address.tag.name}", description = "${swagger.address.tag.description}")
 public class AddressController {
 
 	private final AddressService addressService;
