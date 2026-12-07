@@ -64,6 +64,7 @@ public class AccountServiceImpl implements AccountService {
 		account.setBranch(branchService.getEntity(accountRequestDTO.getBranchUuid()));
 		account.setCustomer(customerService.getEntity(accountRequestDTO.getCustomerUuid()));
 		if (!account.getCustomer().getKycStatus().equals(KycStatus.VERIFIED)) {
+			log.debug("Account not verified");
 			throw new ValidationException(messageByLocaleService.getMessage("account.error.kycNotVerified", null));
 		}
 
